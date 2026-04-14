@@ -1,0 +1,50 @@
+{% set layout = config.layout|default('cards') %}
+
+<div class="ictech-contact-person ictech-contact-person--{{ layout }}">
+    <div class="ictech-contact-person__title">Contact persons</div>
+
+    <div class="ictech-contact-person__list">
+        {% for p in persons %}
+            <div class="ictech-contact-person__card">
+                {% if config.showGroupName|default(true) and p.group is defined and p.group %}
+                    <div class="ictech-contact-person__group">{{ p.group.name }}</div>
+                {% endif %}
+
+                {% if config.showName|default(true) %}
+                    <div class="ictech-contact-person__name">{{ p.name }}</div>
+                {% endif %}
+
+                {% if config.showAddressBlock|default(true) %}
+                    <div class="ictech-contact-person__address">
+                        {% if config.showStreet|default(true) and p.street %}<div>{{ p.street }}</div>{% endif %}
+                        <div>
+                            {% if config.showPostalCode|default(true) and p.postalCode %}{{ p.postalCode }}{% endif %}
+                            {% if config.showCity|default(true) and p.city %}{% if (config.showPostalCode|default(true) and p.postalCode) %} {% endif %}{{ p.city }}{% endif %}
+                        </div>
+                        <div>
+                            {% if config.showState|default(true) and p.state %}{{ p.state }}{% endif %}
+                            {% if config.showCountry|default(true) and p.country %}{% if (config.showState|default(true) and p.state) %}, {% endif %}{{ p.country }}{% endif %}
+                        </div>
+                    </div>
+                {% endif %}
+
+                {% if config.showContactBlock|default(true) %}
+                    <div class="ictech-contact-person__contact">
+                        {% if config.showEmail|default(true) and p.email %}
+                            <div><a href="mailto:{{ p.email }}">{{ p.email }}</a></div>
+                        {% endif %}
+                        {% if config.showPhone|default(true) and p.phone %}
+                            <div><a href="tel:{{ p.phone|replace({' ': ''}) }}">{{ p.phone }}</a></div>
+                        {% endif %}
+                        {% if config.showFax|default(false) and p.fax %}
+                            <div>Fax: {{ p.fax }}</div>
+                        {% endif %}
+                        {% if config.showSkype|default(false) and p.skype %}
+                            <div>Skype: {{ p.skype }}</div>
+                        {% endif %}
+                    </div>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+</div>

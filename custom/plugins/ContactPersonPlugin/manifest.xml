@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/trunk/src/Core/Framework/Plugin/schema/manifest.xsd">
+    <meta>
+        <name>ContactPersonPlugin</name>
+        <label lang="en-GB">ContactPersonPlugin</label>
+        <description lang="en-GB">Generated Shopware plugin scaffold</description>
+        <author>Nayan Patel</author>
+        <copyright>(c) Nayan Patel</copyright>
+        <version>1.0.0</version>
+        <license>proprietary</license>
+    </meta>
+</manifest>

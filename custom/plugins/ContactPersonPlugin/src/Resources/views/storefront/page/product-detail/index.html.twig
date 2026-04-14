@@ -1,0 +1,15 @@
+{% sw_extends '@Storefront/storefront/page/product-detail/index.html.twig' %}
+
+{% block page_product_detail_content %}
+    {{ parent() }}
+
+    {% set ext = page.extensions.ictechContactPersons ?? null %}
+    {% if ext and ext.persons is defined %}
+        <div class="ictech-contact-person-wrapper">
+            {% sw_include '@Storefront/storefront/component/ictech-contact-person/block.html.twig' with {
+                persons: ext.persons,
+                config: ext.config
+            } %}
+        </div>
+    {% endif %}
+{% endblock %}

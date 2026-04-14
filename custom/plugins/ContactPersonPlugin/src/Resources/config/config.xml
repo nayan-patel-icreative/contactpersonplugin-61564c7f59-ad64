@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>ContactPersonPlugin</title>
+
+        <input-field type="bool">
+            <name>enabled</name>
+            <label>Enable module</label>
+            <defaultValue>true</defaultValue>
+        </input-field>
+
+        <input-field type="single-select">
+            <name>displayMode</name>
+            <label>Display mode</label>
+            <defaultValue>product</defaultValue>
+            <options>
+                <option><id>product</id><name>Product detail page</name></option>
+                <option><id>all</id><name>All pages (embed manually)</name></option>
+            </options>
+        </input-field>
+
+        <input-field type="single-select">
+            <name>layout</name>
+            <label>Layout</label>
+            <defaultValue>cards</defaultValue>
+            <options>
+                <option><id>cards</id><name>Cards</name></option>
+                <option><id>grid</id><name>Grid</name></option>
+                <option><id>list</id><name>List</name></option>
+            </options>
+        </input-field>
+
+        <input-field type="bool"><name>showAddressBlock</name><label>Show address block</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showContactBlock</name><label>Show contact block</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showGroupName</name><label>Show group name</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showName</name><label>Show name</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showStreet</name><label>Show street</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showPostalCode</name><label>Show postal code</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showCountry</name><label>Show country</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showState</name><label>Show state</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showCity</name><label>Show city</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showEmail</name><label>Show email</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showPhone</name><label>Show phone</label><defaultValue>true</defaultValue></input-field>
+        <input-field type="bool"><name>showFax</name><label>Show fax</label><defaultValue>false</defaultValue></input-field>
+        <input-field type="bool"><name>showSkype</name><label>Show Skype</label><defaultValue>false</defaultValue></input-field>
+    </card>
+</config>

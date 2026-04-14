@@ -1,0 +1,16 @@
+{
+  "name": "generated/shopware-project",
+  "description": "Generated Shopware project skeleton",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "shopware/core": "^6.6"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "post-install-cmd": [
+      "@php -r \"echo 'Project installed. Run Shopware installation as usual.\\n';\""
+    ]
+  }
+}
